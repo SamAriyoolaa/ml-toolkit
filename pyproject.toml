@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mltoolkit"
+version = "0.1.0"
+description = "Shared EDA, evaluation and I/O helpers for tabular machine-learning projects"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "SamAriyoolaa" }]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "matplotlib>=3.7",
+    "seaborn>=0.13",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+vif = ["statsmodels>=0.14"]
+test = ["pytest>=7", "statsmodels>=0.14"]
+
+[project.urls]
+Homepage = "https://github.com/SamAriyoolaa/ml-toolkit"
+
+[tool.setuptools]
+packages = ["mltoolkit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
